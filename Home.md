@@ -13,7 +13,7 @@ Many types are code-first, and do not have a reliance on CoreWF. These types may
 - Tafs.Activities.Extensions - Provides some helpful CodeActivities, generally to help eliminate some pain points with WorkflowFoundation.
 - Tafs.Activities.Extensions.Design - Provides the design types for Tafs.Activities.Extensions. **This library requires Windows.**
 
-- Tafs.Activities.Finance - Provides some helpful types for working with finance. Currently the only type is [SocialSecurityNumber](), but more types may come soon.
+- Tafs.Activities.Finance - Provides some helpful types for working with finance. Currently the only type is [SocialSecurityNumber](https://github.com/TA-RPA/Tafs.Activities/blob/main/src/Tafs.Activities.Finance/Models/SocialSecurityNumber.cs), but more types may come soon.
 
 - Tafs.Activities.Functions - Maps a lambda statement to a Func<T>.
 
